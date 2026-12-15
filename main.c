@@ -12,5 +12,7 @@ line. otherwise, the code works without it bu the output will be on the same lin
     ,writing just | confuses the machine sice | is a special character in C.. its the same
     concept for the "" also for % (e.g in the next command) and sometimes though not often the '' or ' */
     printf("I'm 100%% sure today is 11th/Dec/2026.\n");
+    printf("Hello from Git!\n");
+
     return 0;
 }
